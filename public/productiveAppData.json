@@ -1,0 +1,272 @@
+[
+  {
+    "image": "https://i.ibb.co.com/gbbsqpyh/q-0er-RFNRMmt5-Jb-QY2-Aj-MZm-JKt-Pv-HEG4-BNwn1-s-L5ve05s-Ncf-X2-Ok-Iu-J6-E-y5fs-Pyj-Rql-Go-CCAhz8-IE.jpg",
+    "title": "Todoist",
+    "companyName": "Doist Inc.",
+    "id": 101,
+    "description": "The simple, yet powerful task management tool that keeps your work and life organized. Capture, organize, and prioritize tasks instantly.",
+    "size": 75,
+    "reviews": 385200,
+    "ratingAvg": 4.7,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 6500 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 55000 },
+      { "name": "5 star", "count": 306700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/21pYMH4L/notion.png",
+    "title": "Notion",
+    "companyName": "Notion Labs, Inc.",
+    "id": 102,
+    "description": "The all-in-one workspace for notes, tasks, wikis, and databases. Build your knowledge base, manage projects, and collaborate seamlessly.",
+    "size": 150,
+    "reviews": 125500,
+    "ratingAvg": 4.8,
+    "downloads": "15M",
+    "ratings": [
+      { "name": "1 star", "count": 2100 },
+      { "name": "2 star", "count": 3400 },
+      { "name": "3 star", "count": 7500 },
+      { "name": "4 star", "count": 22500 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/p6Tpw7ww/asana.png",
+    "title": "Asana",
+    "companyName": "Asana, Inc.",
+    "id": 103,
+    "description": "Team collaboration and project management tool. Track all your work, from daily tasks to strategic initiatives.",
+    "size": 110,
+    "reviews": 92100,
+    "ratingAvg": 4.6,
+    "downloads": "1M",
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 6100 },
+      { "name": "4 star", "count": 18000 },
+      { "name": "5 star", "count": 64000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/BVrqPxpZ/Trello.png",
+    "title": "Trello",
+    "companyName": "Atlassian",
+    "id": 104,
+    "description": "Visual work management tool using Kanban boards. Great for organizing anything from simple to-do lists to complex projects.",
+    "size": 88,
+    "reviews": 250000,
+    "ratingAvg": 4.5,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 21000 },
+      { "name": "4 star", "count": 55000 },
+      { "name": "5 star", "count": 163000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/1JR07YxM/google-calendar.png",
+    "title": "Google Calendar",
+    "companyName": "Google LLC",
+    "id": 105,
+    "description": "Your essential tool for time management and scheduling. Easily manage events, share your calendar, and set smart goals.",
+    "size": 60,
+    "reviews": 550000,
+    "ratingAvg": 4.6,
+    "downloads": "10M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 367000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/60tWZYM7/Evernote.png",
+    "title": "Evernote",
+    "companyName": "Evernote Corporation",
+    "id": 106,
+    "description": "Capture everything from quick notes to in-depth research. Your digital brain for organizing ideas, projects, and life's details.",
+    "size": 130,
+    "reviews": 180000,
+    "ratingAvg": 4.3,
+    "downloads": "1M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 45000 },
+      { "name": "5 star", "count": 80000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Mx2h8PNh/forest.png",
+    "title": "Forest: Focus",
+    "companyName": "SeekrTech Co., Ltd.",
+    "id": 107,
+    "description": "Stay focused and present by planting a virtual tree when you start a task. Gamifies productivity and helps beat phone addiction.",
+    "size": 55,
+    "reviews": 150500,
+    "ratingAvg": 4.7,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 28000 },
+      { "name": "5 star", "count": 115000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/jk32s7tw/TickTick.png",
+    "title": "TickTick",
+    "companyName": "TickTick Team",
+    "id": 108,
+    "description": "Powerful to-do list, habit tracker, and Pomodoro timer all in one. Get all your life's tasks organized and scheduled.",
+    "size": 65,
+    "reviews": 105000,
+    "ratingAvg": 4.8,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 80000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/bgdjjXpX/Microsoft365.png",
+    "title": "Microsoft 365",
+    "companyName": "Microsoft Corporation",
+    "id": 109,
+    "description": "The essential suite of office productivity tools including Word, Excel, PowerPoint, and Outlook, fully integrated and cloud-based.",
+    "size": 220,
+    "reviews": 600000,
+    "ratingAvg": 4.4,
+    "downloads": "10M",
+    "ratings": [
+      { "name": "1 star", "count": 25000 },
+      { "name": "2 star", "count": 35000 },
+      { "name": "3 star", "count": 65000 },
+      { "name": "4 star", "count": 115000 },
+      { "name": "5 star", "count": 360000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0GLD7Rf/ClickUp.png",
+    "title": "ClickUp",
+    "companyName": "ClickUp, Inc.",
+    "id": 110,
+    "description": "One app to replace them all. Project management, documents, goals, and chat for all team sizes.",
+    "size": 95,
+    "reviews": 55500,
+    "ratingAvg": 4.5,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 2300 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 35000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/cc2XnBJp/Clockify.png",
+    "title": "Clockify",
+    "companyName": "COING, Inc.",
+    "id": 111,
+    "description": "A 100% free time tracking software for teams. Track work hours across projects with a simple click.",
+    "size": 40,
+    "reviews": 32000,
+    "ratingAvg": 4.7,
+    "downloads": "1M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 7000 },
+      { "name": "5 star", "count": 22000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/6RzKzjXz/Any-do.png",
+    "title": "Any.do",
+    "companyName": "Any.do",
+    "id": 112,
+    "description": "All-in-one to-do list, planner, and calendar. Simplifies life with tasks, reminders, lists, and planning in one app.",
+    "size": 80,
+    "reviews": 150000,
+    "ratingAvg": 4.6,
+    "downloads": "2.5M",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 4500 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 32500 },
+      { "name": "5 star", "count": 100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/N2mWvMqb/Obsidian.png",
+    "title": "Obsidian",
+    "companyName": "Dynalist, Inc.",
+    "id": 113,
+    "description": "A powerful knowledge base that runs on plain text Markdown files. Create a map of your thoughts and ideas.",
+    "size": 70,
+    "reviews": 18000,
+    "ratingAvg": 4.9,
+    "downloads": "1M",
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/CsK8nYMS/Rescue-Time.png",
+    "title": "RescueTime",
+    "companyName": "RescueTime, Inc.",
+    "id": 114,
+    "description": "Automatically tracks time spent on apps and websites to help you focus and increase your productive hours.",
+    "size": 45,
+    "reviews": 8500,
+    "ratingAvg": 4.5,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 4800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DHn5yMPH/Grammarly.png",
+    "title": "Grammarly",
+    "companyName": "Grammarly, Inc.",
+    "id": 115,
+    "description": "Your AI writing assistant. Improve grammar, clarity, engagement, and delivery across all your apps and documents.",
+    "size": 90,
+    "reviews": 420000,
+    "ratingAvg": 4.4,
+    "downloads": "7.5M",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 220000 }
+    ]
+  }
+]

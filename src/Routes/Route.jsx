@@ -5,16 +5,19 @@ import Home from "../Pages/Home";
 import Apps from "../Pages/Apps";
 import ErrorPage from "../Pages/ErrorPage";
 import Installation from "../Pages/Installation";
+import AppsDetails from "../Pages/AppsDetails";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout></MainLayout>,
     errorElement: <ErrorPage></ErrorPage>,
+    hydrateFallbackElement: <p>Loading...</p>,
     children: [
       {
         index: true,
-        element: <Home></Home>,
+        Component: Home,
+        loader: () => fetch("./productiveAppData.json"),
       },
       {
         path: "/apps",
@@ -23,6 +26,10 @@ const router = createBrowserRouter([
       {
         path: "/installation",
         element: <Installation></Installation>,
+      },
+      {
+        path: "/details/:id",
+        element: <AppsDetails></AppsDetails>,
       },
     ],
   },
